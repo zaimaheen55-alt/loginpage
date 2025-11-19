@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design Practice - HTML, CSS & JavaScript Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: pink;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1, h3 {
+            color: #2c3e50;
+            border: 2px solid #000;
+            padding: 10px;
+            background: #fff;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #2c3e50;
+            background: #ecf0f1;
+            padding: 8px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+
+        p {
+            border: 2px dashed #333;
+            padding: 15px;
+            background: #fefefe;
+            border-radius: 6px;
+            margin: 15px 0;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        #img-container {
+            overflow: auto;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .float-right {
+            float: right;
+            margin: 10px;
+            max-width: 300px;
+            border: 3px solid #2c3e50;
+            border-radius: 10px;
+        }
+
+        a {
+            color: #2980b9;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            background: #ecf0f1;
+            border-radius: 5px;
+            display: inline-block;
+            margin: 5px;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            background: #bdc3c7;
+        }
+
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+        }
+
+        table th, table td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        table th {
+            background: #2c3e50;
+            color: white;
+        }
+
+        nav {
+            margin-top: 15px;
+            padding: 10px;
+            background: #ecf0f1;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        nav a {
+            margin-right: 15px;
+        }
+
+        /* Flexbox Layout Demo */
+        .flexbox-demo {
+            display: flex;
+            gap: 20px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .flex-item {
+            flex: 1;
+            background: #3498db;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            min-width: 200px;
+            text-align: center;
+        }
+
+        /* Button Styles */
+        button {
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px 5px;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #229954;
+            transform: scale(1.05);
+        }
+
+        input[type="text"], input[type="number"] {
+            padding: 10px;
+            margin: 5px;
+            border: 2px solid #2c3e50;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .result-box {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            min-height: 30px;
+            font-weight: bold;
+        }
+
+        #dynamic-content {
+            background: #d4edda;
+            border: 2px solid #28a745;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            text-align: center;
+        }
+
+        .form-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 500px;
+            margin: 20px auto;
+            box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .error {
+            color: #e74c3c;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .success {
+            color: #27ae60;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        video {
+            border-radius: 10px;
+            max-width: 100%;
+            margin: 20px auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎨 Web Design Practice Lab</h1>
+
+    <!-- Navigation Links -->
+    <nav>
+        <a href="#html-section">HTML</a>
+        <a href="#css-section">CSS</a>
+        <a href="#javascript-section">JavaScript</a>
+        <a href="#table-section">Tables</a>
+        <a href="#media-section">Media</a>
+    </nav>
+
+    <!-- HTML Text Formatting Section -->
+    <section id="html-section">
+        <h2>1. HTML Text Formatting Tags</h2>
+        <p><strong>Bold Text</strong> | <em>Italic Text</em> | <u>Underlined Text</u> | <mark>Highlighted Text</mark></p>
+        <p><small>Small Text</small> | <del>Deleted Text</del> | <ins>Inserted Text</ins></p>
+        <p>H<sub>2</sub>O (subscript) | E=mc<sup>2</sup> (superscript)</p>
+    </section>
+
+    <!-- Lists Section -->
+    <section>
+        <h2>2. Ordered and Unordered Lists</h2>
+        
+        <h3>Unordered List (Items):</h3>
+        <ul>
+            <li>HTML - HyperText Markup Language</li>
+            <li>CSS - Cascading Style Sheets</li>
+            <li>JavaScript - Programming Language</li>
+        </ul>
+
+        <h3>Ordered List (Steps):</h3>
+        <ol>
+            <li>Write HTML structure</li>
+            <li>Style with CSS</li>
+            <li>Add interactivity with JavaScript</li>
+            <li>Test in browser</li>
+            <li>Deploy website</li>
+        </ol>
+    </section>
+
+    <!-- Table Section -->
+    <section id="table-section">
+        <h2>3. Data Table Display</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Sl. No.</th>
+                    <th>Item</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Mask</td>
+                    <td>Health</td>
+                    <td>₹50</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Pen</td>
+                    <td>Stationery</td>
+                    <td>₹20</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Book</td>
+                    <td>Education</td>
+                    <td>₹200</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Notebook</td>
+                    <td>Stationery</td>
+                    <td>₹40</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Images Section -->
+    <section id="media-section">
+        <h2>4. Images and Media</h2>
+        <div id="img-container">
+            <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/57df590b-183b-4a58-b117-e68d442b1078" 
+                 alt="Futon Cloud Illustration" 
+                 class="float-right"
+                 style="max-width: 280px;">
+            <p>This demonstrates an image with <strong>float: right</strong> property. The text wraps around the image, creating a magazine-style layout. This is a common technique in web design for integrating images with text content.</p>
+            <p>The image shows a cute illustration that adds visual appeal to the webpage. CSS styling includes borders, border-radius for rounded corners, and proper spacing.</p>
+        </div>
+    </section>
+
+    <!-- CSS Styling Demos -->
+    <section id="css-section">
+        <h2>5. CSS Styling Demonstrations</h2>
+        
+        <h3>Box Model Example</h3>
+        <p style="background: #3498db; color: white; padding: 20px; margin: 20px; border: 5px solid #2c3e50;">
+            This box demonstrates the CSS Box Model with padding, margin, border, and background color.
+        </p>
+
+        <h3>Flexbox Layout</h3>
+        <div class="flexbox-demo">
+            <div class="flex-item">Flex Item 1</div>
+            <div class="flex-item">Flex Item 2</div>
+            <div class="flex-item">Flex Item 3</div>
+        </div>
+    </section>
+
+    <!-- JavaScript Section -->
+    <section id="javascript-section">
+        <h2>6. JavaScript Interactive Features</h2>
+
+        <h3>JavaScript Alert</h3>
+        <button onclick="showAlert()">Click for Alert! 🔔</button>
+
+        <h3>Hello World Output</h3>
+        <button onclick="printHelloWorld()">Print Hello World</button>
+        <div id="hello-output" class="result-box"></div>
+
+        <h3>If Statement Demo</h3>
+        <input type="number" id="age-input" placeholder="Enter your age">
+        <button onclick="checkAge()">Check Age</button>
+        <div id="age-result" class="result-box"></div>
+
+        <h3>If-Else Statement Demo</h3>
+        <input type="number" id="number-input" placeholder="Enter a number">
+        <button onclick="checkEvenOdd()">Check Even/Odd</button>
+        <div id="even-odd-result" class="result-box"></div>
+
+        <h3>Add Two Numbers</h3>
+        <input type="number" id="num1" placeholder="Number 1">
+        <input type="number" id="num2" placeholder="Number 2">
+        <button onclick="addNumbers()">Add Numbers ➕</button>
+        <div id="add-result" class="result-box"></div>
+
+        <h3>Multiply Three Numbers (Using Function)</h3>
+        <input type="number" id="mul1" placeholder="Number 1">
+        <input type="number" id="mul2" placeholder="Number 2">
+        <input type="number" id="mul3" placeholder="Number 3">
+        <button onclick="multiplyThree()">Multiply ✖️</button>
+        <div id="multiply-result" class="result-box"></div>
+
+        <h3>Dynamic Content Change</h3>
+        <div id="dynamic-content">Original Content - Click button to change!</div>
+        <button onclick="changeContent()">Change Content 🔄</button>
+
+        <h3>Form Validation Demo</h3>
+        <div class="form-container">
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" placeholder="Enter username"><br><br>
+            
+            <label for="email">Email:</label><br>
+            <input type="text" id="email" placeholder="Enter email"><br><br>
+            
+            <button onclick="validateForm()">Validate Form ✓</button>
+            <div id="validation-result"></div>
+        </div>
+    </section>
+
+    <!-- Links Section -->
+    <section>
+        <h2>7. Styled Links</h2>
+        <p>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">Learn HTML</a>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">Learn CSS</a>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">Learn JavaScript</a>
+        </p>
+    </section>
+
+    <script>
+        // 1. Print Hello World
+        function printHelloWorld() {
+            document.getElementById('hello-output').innerHTML = '👋 Hello World! Welcome to JavaScript!';
+        }
+
+        // 2. Show Alert
+        function showAlert() {
+            alert('🎉 This is a JavaScript Alert! You clicked the button!');
+        }
+
+        // 3. If Statement - Check Age
+        function checkAge() {
+            const age = parseInt(document.getElementById('age-input').value);
+            const resultDiv = document.getElementById('age-result');
+            
+            if (isNaN(age)) {
+                resultDiv.innerHTML = '⚠️ Please enter a valid number!';
+                return;
+            }
+            
+            if (age >= 18) {
+                resultDiv.innerHTML = '✅ You are an adult! Age: ' + age;
+            } else if (age > 0) {
+                resultDiv.innerHTML = '👶 You are a minor. Age: ' + age;
+            } else {
+                resultDiv.innerHTML = '❌ Please enter a valid age!';
+            }
+        }
+
+        // 4. If-Else Statement - Check Even/Odd
+        function checkEvenOdd() {
+            const number = parseInt(document.getElementById('number-input').value);
+            const resultDiv = document.getElementById('even-odd-result');
+            
+            if (isNaN(number)) {
+                resultDiv.innerHTML = '⚠️ Please enter a valid number!';
+                return;
+            }
+            
+            if (number % 2 === 0) {
+                resultDiv.innerHTML = '✅ ' + number + ' is an EVEN number';
+            } else {
+                resultDiv.innerHTML = '✅ ' + number + ' is an ODD number';
+            }
+        }
+
+        // 5. Add Two Numbers
+        function addNumbers() {
+            const num1 = parseFloat(document.getElementById('num1').value);
+            const num2 = parseFloat(document.getElementById('num2').value);
+            const resultDiv = document.getElementById('add-result');
+            
+            if (isNaN(num1) || isNaN(num2)) {
+                resultDiv.innerHTML = '⚠️ Please enter valid numbers!';
+                return;
+            }
+            
+            const sum = num1 + num2;
+            resultDiv.innerHTML = '✅ Result: ' + num1 + ' + ' + num2 + ' = ' + sum;
+        }
+
+        // 6. Multiply Three Numbers Using Function
+        function multiply(a, b, c) {
+            return a * b * c;
+        }
+
+        function multiplyThree() {
+            const num1 = parseFloat(document.getElementById('mul1').value);
+            const num2 = parseFloat(document.getElementById('mul2').value);
+            const num3 = parseFloat(document.getElementById('mul3').value);
+            const resultDiv = document.getElementById('multiply-result');
+            
+            if (isNaN(num1) || isNaN(num2) || isNaN(num3)) {
+                resultDiv.innerHTML = '⚠️ Please enter valid numbers in all fields!';
+                return;
+            }
+            
+            const product = multiply(num1, num2, num3);
+            resultDiv.innerHTML = '✅ Result: ' + num1 + ' × ' + num2 + ' × ' + num3 + ' = ' + product;
+        }
+
+        // 7. Change Content Dynamically
+        let contentChanged = false;
+        function changeContent() {
+            const contentDiv = document.getElementById('dynamic-content');
+            
+            if (!contentChanged) {
+                contentDiv.innerHTML = '🎉 Content Changed Successfully! This is the new dynamic content.';
+                contentDiv.style.background = '#fff3cd';
+                contentDiv.style.border = '2px solid #ffc107';
+                contentChanged = true;
+            } else {
+                contentDiv.innerHTML = 'Original Content - Click button to change!';
+                contentDiv.style.background = '#d4edda';
+                contentDiv.style.border = '2px solid #28a745';
+                contentChanged = false;
+            }
+        }
+
+        // 8. Form Validation
+        function validateForm() {
+            const username = document.getElementById('username').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const resultDiv = document.getElementById('validation-result');
+            
+            // Clear previous results
+            resultDiv.innerHTML = '';
+            
+            // Validate username
+            if (username === '') {
+                resultDiv.innerHTML = '<div class="error">❌ Username is required!</div>';
+                return false;
+            }
+            
+            if (username.length < 3) {
+                resultDiv.innerHTML = '<div class="error">❌ Username must be at least 3 characters!</div>';
+                return false;
+            }
+            
+            // Validate email
+            if (email === '') {
+                resultDiv.innerHTML = '<div class="error">❌ Email is required!</div>';
+                return false;
+            }
+            
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(email)) {
+                resultDiv.innerHTML = '<div class="error">❌ Please enter a valid email address!</div>';
+                return false;
+            }
+            
+            // Success
+            resultDiv.innerHTML = '<div class="success">✅ Form is valid! Username: ' + username + ' | Email: ' + email + '</div>';
+            return true;
+        }
+    </script>
+
+</body>
+</html>
